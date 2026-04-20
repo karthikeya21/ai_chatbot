@@ -1,5 +1,6 @@
 # ai_chatbot
-# 📄 RAG-based Chatbot (LangChain + FAISS + OpenAI)
+# RAG-based Chatbot 
+# LangChain + FAISS + OpenAI
 
 A Retrieval-Augmented Generation (RAG) based chatbot that allows users to ask questions from documents (PDF).
 The system retrieves relevant chunks using a vector database and generates accurate answers using an LLM.
