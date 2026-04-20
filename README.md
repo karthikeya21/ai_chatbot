@@ -9,7 +9,7 @@ The system retrieves relevant chunks using a vector database and generates accur
 
 ## ⚙️ Setup Instructions
 
-### 1️⃣ Clone the repository
+### 1. Clone the repository
 
 ```
 git clone <your-repo-url>
@@ -18,7 +18,7 @@ cd <your-project-folder>
 
 ---
 
-### 2️⃣ Create virtual environment
+### 2. Create virtual environment
 
 ```
 conda create -n chatbot_env python=3.10
@@ -27,7 +27,7 @@ conda activate chatbot_env
 
 ---
 
-### 3️⃣ Install dependencies
+### 3️. Install dependencies
 
 ```
 pip install langchain langchain-community langchain-core langchain-openai openai faiss-cpu pypdf python-dotenv
@@ -35,7 +35,7 @@ pip install langchain langchain-community langchain-core langchain-openai openai
 
 ---
 
-### 4️⃣ Set API Key
+### 4️. Set API Key
 
 ####  Option 1: Using environment variable
 
@@ -56,7 +56,7 @@ OPENAI_API_KEY=your_api_key
 
 ---
 
-## ▶️ Run the Application
+## Run the Application
 
 ```
 python chatbot.py
@@ -64,7 +64,7 @@ python chatbot.py
 
 ---
 
-## 💬 Usage
+##  Usage
 
 * Enter your query in the terminal
 * The chatbot retrieves relevant document chunks
@@ -79,7 +79,7 @@ Answer: The candidate has experience in Python, Machine Learning...
 
 ---
 
-## 🔧 Dependencies
+##  Dependencies
 
 ```
 langchain
